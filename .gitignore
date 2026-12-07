@@ -1,0 +1,24 @@
+# ! Files and folders ignored by Git.
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+#! Intellij Idea -->
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+#! VsCode --> 
+.vscode/
+
+#! MacOs --> 
+.DS_Store
+
+#! Environment secrets --> 
+.env
+*.env
+!.env.example
+application-local.properties
